@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Glow Studio Salon — Appointment, Review & Dashboard Combo Demo</title>
+<meta name="description" content="Demo: appointment reminders, missed-call text-back, review requests and a sales dashboard for a fictional US salon. Sample data only.">
+<link rel="stylesheet" href="assets/style.css?v=20251225a">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap topbar-in">
+    <div class="brand"><span class="brand-mark">G</span> Glow Studio Salon <span class="brand-sub">Austin, TX · demo</span></div>
+    <a class="btn btn-small" href="mailto:hello@chanchalflow.dpdns.org?subject=Free%20demo%20call%20-%20salon%20combo">Book a free demo call</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <p class="eyebrow">Demo · Fictional business · Sample data</p>
+    <h1>Never lose a booking to a missed call or a no-show again.</h1>
+    <p class="lead">One simple system for salons, clinics and local services: automatic appointment reminders, missed-call text-back, Google review requests, and a clear sales dashboard — so you see exactly what is working.</p>
+    <div class="hero-cta">
+      <a class="btn" href="#demo">See the live demo</a>
+      <a class="btn btn-ghost" href="#pricing">See example pricing</a>
+    </div>
+    <p class="fineprint">This page is a demonstration built for a fictional salon, “Glow Studio Salon, Austin TX”. All names, messages, numbers and charts are sample data — not a real business and not real results.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2>The problem every busy salon knows</h2>
+    <div class="grid3">
+      <div class="card"><div class="card-icon">📞</div><h3>Missed calls = lost clients</h3><p>Your hands are busy with a client, the phone rings, nobody picks up. Most callers never call back — they book with the next salon on Google.</p></div>
+      <div class="card"><div class="card-icon">🪑</div><h3>No-shows waste your chair</h3><p>A booked slot that stays empty is money gone. Clients forget — a friendly reminder the day before fixes most of it.</p></div>
+      <div class="card"><div class="card-icon">⭐</div><h3>Happy clients, few reviews</h3><p>Clients love the service but never leave a Google review unless you ask at the right moment, with one tap.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="demo">
+  <div class="wrap">
+    <h2>See it work — interactive demo</h2>
+    <p class="section-lead">Pick a scenario and press play. This is a simulation with sample messages, exactly like your clients would see on their phone.</p>
+    <div class="demo-layout">
+      <div class="demo-controls">
+        <button class="scenario active" data-scenario="reminder">1 · Appointment reminder</button>
+        <button class="scenario" data-scenario="missed">2 · Missed-call text-back</button>
+        <button class="scenario" data-scenario="review">3 · Review request</button>
+        <p class="scenario-desc" id="scenarioDesc"></p>
+        <button class="btn" id="playBtn">▶ Play demo</button>
+      </div>
+      <div class="phone">
+        <div class="phone-notch"></div>
+        <div class="phone-head"><div class="avatar">G</div><div><strong>Glow Studio Salon</strong><span>Text message · sample</span></div></div>
+        <div class="phone-body" id="phoneBody"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <h2>Your numbers, clear at a glance</h2>
+    <p class="section-lead">The dashboard shows bookings, no-shows, reviews and revenue by service — updated from your booking data. Every chart below uses <strong>sample data</strong> for the fictional demo salon.</p>
+    <div class="grid2">
+      <div class="chart-card"><h3>Weekly bookings <span class="tag">sample data</span></h3><canvas id="chartBookings" width="520" height="260"></canvas></div>
+      <div class="chart-card"><h3>No-show rate — before vs after reminders <span class="tag">sample data</span></h3><canvas id="chartNoshow" width="520" height="260"></canvas></div>
+      <div class="chart-card"><h3>Google reviews growth <span class="tag">sample data</span></h3><canvas id="chartReviews" width="520" height="260"></canvas></div>
+      <div class="chart-card"><h3>Revenue by service (this month) <span class="tag">sample data</span></h3><canvas id="chartRevenue" width="520" height="260"></canvas></div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="wrap">
+    <h2>How it works</h2>
+    <div class="grid3">
+      <div class="card"><div class="step-num">1</div><h3>We connect your bookings</h3><p>Your appointment list (even a simple spreadsheet or your booking app export) connects to the reminder system. Setup takes a few days, not weeks.</p></div>
+      <div class="card"><div class="step-num">2</div><h3>Clients get automatic texts</h3><p>Booking confirmation, a reminder before the visit, a text-back when a call is missed, and a review request after a happy visit — all automatic, in your salon’s name.</p></div>
+      <div class="card"><div class="step-num">3</div><h3>You watch the dashboard</h3><p>Bookings, no-shows, reviews and revenue in one clear view, so you know which services and days make you money.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="pricing">
+  <div class="wrap narrow">
+    <h2>Example pricing</h2>
+    <div class="price-card">
+      <div class="price-row"><span>One-time setup (reminders + text-back + reviews + dashboard)</span><strong>$399</strong></div>
+      <div class="price-row"><span>Monthly (messages, dashboard, support)</span><strong>$79/mo</strong></div>
+      <p class="fineprint">Example pricing for illustration — final quote depends on your booking volume and tools. 50% advance to start, balance after setup is live.</p>
+      <a class="btn" href="mailto:hello@chanchalflow.dpdns.org?subject=Free%20demo%20call%20-%20salon%20combo">Book a free demo call</a>
+    </div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="wrap narrow">
+    <h2>Questions</h2>
+    <div class="faq">
+      <h3>How long does setup take?</h3>
+      <p>Typically 3–5 business days once we have your booking details and message wording approved by you.</p>
+      <h3>What do you need from me?</h3>
+      <p>Your service list, opening hours, how bookings come in today (app, phone, spreadsheet), and 30 minutes to approve the message wording. No technical work on your side.</p>
+      <h3>Do clients need to install anything?</h3>
+      <p>No. Everything works over normal text messages and a Google review link.</p>
+      <h3>Can I cancel?</h3>
+      <p>Example policy: monthly plan, cancel anytime with 30 days’ notice; the setup fee is not refundable once the system is live. Final terms are agreed in writing before we start.</p>
+      <h3>Is this a real salon?</h3>
+      <p>No — “Glow Studio Salon, Austin TX” is fictional and every number on this page is sample data, shown only to demonstrate how the system works.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Demo by Chanchal</strong> — Power BI, websites &amp; automation</p>
+    <p><a href="mailto:hello@chanchalflow.dpdns.org">hello@chanchalflow.dpdns.org</a></p>
+    <p class="fineprint">Demonstration page with a fictional business and sample data. No real client results are claimed.</p>
+  </div>
+</footer>
+
+<script src="assets/app.js?v=20251225a"></script>
+</body>
+</html>
